@@ -10,8 +10,8 @@ Legal documents for MediTrack, hosted via GitHub Pages.
 ## Hosting
 
 These documents are hosted at:
-- Privacy Policy: `https://[your-username].github.io/MediTrack-legal/privacy-policy.html`
-- Terms of Service: `https://[your-username].github.io/MediTrack-legal/terms-of-service.html`
+- Privacy Policy: `https://adnankhan0.github.io/MediTrack-legal/privacy-policy.html`
+- Terms of Service: `https://adnankhan0.github.io/MediTrack-legal/terms-of-service.html`
 
 ## Usage
 
